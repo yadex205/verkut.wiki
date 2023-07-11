@@ -8,9 +8,10 @@
   * H264VideoDecoder
   * HapVideoDecoder
   * MjpegVideoDecoder
-* VerkutVideoFrameRenderer
-  * RgbDxt1VideoFrameRenderer
-  * RgbaDxt5VideoFrameRenderer
+* VerkutTextureRenderer
+  * RgbRawTextureRenderer
+  * RgbDxt1TextureRenderer
+  * RgbaDxt5TextureRenderer
 * VerkutMediaPlayer
   * VideoFileMediaPlayer
   * ImageFileMediaPlayer

@@ -4,9 +4,10 @@
   * AviContainerParser
   * MatroskaContainerParser
 * VerkutVideoDecoder
-  * HapVideoDecoder
-  
   * Av1VideoDecoder
+  * H264VideoDecoder
+  * HapVideoDecoder
+  * MjpegVideoDecoder
 * VerkutVideoFrameRenderer
   * RgbDxt1VideoFrameRenderer
   * RgbaDxt5VideoFrameRenderer

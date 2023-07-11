@@ -15,3 +15,7 @@
 * VerkutMediaPlayer
   * VideoFileMediaPlayer
   * ImageFileMediaPlayer
+* VerkutMixer
+* VerkutController
+  * KeyboardController
+  * MidiController

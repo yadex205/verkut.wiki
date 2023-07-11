@@ -11,3 +11,6 @@
 * VerkutVideoFrameRenderer
   * RgbDxt1VideoFrameRenderer
   * RgbaDxt5VideoFrameRenderer
+* VerkutMediaPlayer
+  * VideoFileMediaPlayer
+  * ImageFileMediaPlayer

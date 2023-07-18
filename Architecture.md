@@ -1,8 +1,13 @@
-* VerkutContainerParser
-  * QuickTimeContainerParser
-  * Mp4ContainerParser
-  * AviContainerParser
-  * MatroskaContainerParser
+* VerkutContainer
+  * QuickTimeContainer
+  * Mp4Container
+  * AviContainer
+  * MatroskaContainer
+* VerkutContainerPlayer
+  * QuickTimeContainerPlayer
+  * Mp4ContainerPlayer
+  * AviContainerPlayer
+  * MatroskaContainerPlayer
 * VerkutVideoDecoder
   * Av1VideoDecoder
   * H264VideoDecoder
